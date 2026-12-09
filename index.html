@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hosea Wambui | Software Developer &amp; Data Science Student</title>
-<meta name="description" content="Portfolio of Hosea Wamathai Wambui: second-year BSc Data Science student and developing software developer with paid client experience, interested in web development, cybersecurity and data.">
+<title>Hosea Wambui | Software Developer, Data Science &amp; Cybersecurity</title>
+<meta name="description" content="Hosea Wamathai Wambui is a BSc Data Science student and software developer in Kenya, building web applications, collaborative systems, data-driven tools and exploring cybersecurity.">
 <meta name="theme-color" content="#05060a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -326,13 +326,21 @@ var div=T('div'),span=T('span'),a=T('a'),para=T('p'),h1=T('h1'),h2=T('h2'),h3=T(
 var NAV=[['About','#about'],['Skills','#skills'],['Projects','#projects'],['Journey','#journey'],['Contact','#contact']];
 
 var TIERS=[
-  {label:'Comfortable building with',level:3,items:['HTML5','CSS3','JavaScript','React.js','Responsive design','CSS Grid & Flexbox','DOM & events','Git & GitHub','VS Code','Vercel']},
-  {label:'Used in projects',level:2,items:['Tailwind CSS','Bootstrap','Node.js','Express.js','Python','SQL','Data analysis','Data visualization','Excel','Google Colab','npm','Linux (Ubuntu on WSL)','JSON handling']},
-  {label:'Actively learning',level:1,items:['Advanced JavaScript','Django','REST APIs','Authentication','Machine learning','Statistics','Web app security','Penetration testing']}
+  {label:'Regularly building with',level:3,items:['HTML5','CSS3','JavaScript','React.js','Responsive design','CSS Grid & Flexbox','Git & GitHub','VS Code','Vercel','Python']},
+  {label:'Applied in projects',level:2,items:['Node.js','Express.js','FastAPI','REST APIs','SQLite','SQL','Pandas','NumPy','scikit-learn','pytest','GitHub Actions','npm','Linux (Ubuntu on WSL)','JSON handling','Vite']},
+  {label:'Developing knowledge',level:1,items:['Advanced JavaScript','Django','Authentication & authorization','Machine learning','Statistics','Web application security','Penetration testing','Network security','Quantitative research','MT5 demo integration']}
 ];
 
 var GH='https://github.com/Hoseasunny/';
 var PROJECTS=[
+  {id:'maqts',title:'MAQTS — Multi-Agent Quantitative Trading System',badge:'Ongoing systems project',color:'#62f0e4',art:'chart',url:'github.com/Hoseasunny/MAQTS',
+   desc:'An evolving local-first quantitative trading research and paper/demo platform. Work includes multi-agent architecture, market-data pipelines, strategy evaluation, portfolio risk controls, ledger-centred capital governance, testing and Exness MT5 demo integration. Real-money trading is not enabled.',
+   tags:['Python','FastAPI','SQLite','Pandas & NumPy','scikit-learn','pytest','Risk systems','MT5 demo'],
+   links:[{t:'GitHub repository',h:'https://github.com/Hoseasunny/MAQTS',pri:1}]},
+  {id:'mamacare',title:'MamaCare',badge:'Collaborative contribution',color:'#e7a6bd',art:'user',url:'github.com/Hoseasunny/mamacare',
+   desc:'Contributed to a collaborative maternal-care platform. Work merged upstream includes persistent in-app appointment notifications, authenticated notification APIs and a dashboard notification centre, alongside facility analytics and medicine-access features.',
+   tags:['Python','Backend APIs','Notifications','Dashboard UI','SQLite','Git & pull requests'],
+   links:[{t:'GitHub repository',h:'https://github.com/Hoseasunny/mamacare',pri:1}]},
   {id:'fw82',title:'FW82 Security Solutions',badge:'Paid client work',color:'#4da3ff',art:'shield',url:'fw82securitysolutions.com',
    desc:'A professional website for a security services company, built for a real client. Started 24 November 2025.',
    tags:['React.js','Responsive','UI & styling','Backend-related','Deployment'],
@@ -360,11 +368,12 @@ var PROJECTS=[
 ];
 
 var JOURNEY=[
-  {icon:'js',title:'Advanced JavaScript',items:['Closures, scope & lexical environments','Higher-order functions & callbacks','Array methods & objects','Error handling','Promises and async/await']},
-  {icon:'server',title:'Backend development',items:['Node.js internals & HTTP servers','Express.js & REST APIs','Authentication & authorization','Database integration','Connecting frontends to backends']},
-  {icon:'shield',title:'Cybersecurity',note:'My career direction is increasingly pointing at penetration testing.',items:['Roles, permissions & authorization','Scope & rules of engagement','Web application security','Vulnerability assessment','Ethical hacking & methodologies']},
-  {icon:'chart',title:'Data science & ML',items:['Python for data analysis','Cleaning & preprocessing','Visualization & statistics','Machine learning algorithms','Model evaluation & feature selection']},
-  {icon:'quant',title:'WorldQuant BRAIN',note:'Experimenting and learning, not claiming expertise.',items:['Quantitative research','Running alpha simulations','Reading Sharpe ratio, turnover, fitness','Improving and evaluating signals']}
+  {icon:'js',title:'Application development',items:['React interfaces and responsive layouts','JavaScript behaviour and browser interactions','Component-driven frontend development','Version control and deployment workflows']},
+  {icon:'server',title:'Backend & systems engineering',items:['FastAPI and Node.js service development','REST API design and integration','SQLite data modelling and persistence','Authentication, authorization and workflow design','Automated testing and regression debugging']},
+  {icon:'chart',title:'Data science & intelligent systems',items:['Python, Pandas and NumPy workflows','Data cleaning, analysis and visualization','scikit-learn and machine-learning foundations','Strategy evaluation and quantitative experiments','Interpreting performance metrics and limitations']},
+  {icon:'shield',title:'Cybersecurity',note:'My intended career direction is cybersecurity and penetration testing; I am building the foundations and practical skills.',items:['Web application security fundamentals','Authentication, permissions and access control','Vulnerability assessment concepts','Ethical testing scope and methodology','Secure development practices']},
+  {icon:'quant',title:'Trading systems & risk engineering',note:'Research and simulation only; demo integration is kept separate from real-money execution.',items:['Multi-agent system coordination','Market-data validation and strategy testing','Portfolio risk limits and capital governance','Ledger-based position and reservation controls','Exness MT5 demo workflow integration']},
+  {icon:'build',title:'Product thinking & collaboration',items:['Turning product ideas into scoped requirements','Collaborating through Git branches and pull requests','Reviewing tests, CI results and regressions','Planning SaaS products and deployment costs','Documenting technical decisions and progress']}
 ];
 
 var COURSES=['Large-Scale Data Analysis','Design & Analysis of Algorithms','Advanced Database Systems','Internet Application Programming','ICT Project Management','Machine Learning','Statistics & data analysis'];
@@ -606,7 +615,7 @@ function Hero(){
         h1({'aria-label':'Learning by building.'},
           span({className:'l','aria-hidden':'true'},span({style:{'--d':'.4s'}},'Learning')),
           span({className:'l','aria-hidden':'true'},span({style:{'--d':'.53s'}},'by ',span({className:'shine'},'building.')))),
-        h(Reveal,{as:'p',className:'hero__sub',delay:.8},'I’m Hosea Wambui, a developing software developer and Data Science student with real client experience, a growing backend foundation and a strong pull toward cybersecurity and data.'),
+        h(Reveal,{as:'p',className:'hero__sub',delay:.8},'I’m Hosea Wambui, a BSc Data Science student and software developer building real client websites, backend services and collaborative software systems, while developing my skills in data science and cybersecurity.'),
         h(Reveal,{className:'hero__cta',delay:.95},
           a({className:'btn btn--solid',href:'#projects'},'View projects ',h(Icon,{name:'right',size:13,sw:2.2,className:'arr'})),
           a({className:'btn btn--glass glass',href:'#contact'},'Get in touch')),
@@ -617,7 +626,7 @@ function Hero(){
 }
 
 function Marquee(){
-  var words=['Frontend','React','Node & Express','Python','Data science','Cybersecurity','Always learning'];
+  var words=['Software development','React & APIs','Python','Data science','Systems engineering','Cybersecurity','Always learning'];
   var row=words.map(function(w,i){return span({key:i},w)});
   return div({className:'marquee','aria-hidden':'true'},div({className:'marquee__track'},row,row.map(function(n,i){return h('span',{key:'b'+i},words[i])})));
 }
@@ -629,8 +638,8 @@ function About(){
       h(Slab,{className:'lead'},
         span({className:'mono muted'},'Who I am'),
         para({className:'big'},'I learn by building real things.'),
-        para(null,'I’m a second-year BSc Data Science student, graduating in 2028, and a technology enthusiast interested in software development, data science, artificial intelligence and cybersecurity. I like experimenting, solving problems and finding out how things work behind the scenes.'),
-        para(null,'I’m growing as a software developer while building a foundation in data science and cybersecurity. I’m drawn to useful web applications, backend systems, working with data, and technology that solves real-world problems.')),
+        para(null,'I’m a BSc Data Science student at Meru University of Science and Technology, expecting to graduate in 2028. Alongside my studies, I build web applications, contribute to collaborative software projects and explore how data, automation and intelligent systems can solve practical problems.'),
+        para(null,'My work has expanded from frontend websites into backend APIs, databases, automated testing, system architecture and data-driven applications. I’m also developing a cybersecurity foundation, with a long-term interest in penetration testing and secure software.')),
       h(Slab,{delay:.08},
         span({className:'mono muted'},'How I work'),
         h3(null,'Practice over paperwork'),
@@ -686,7 +695,7 @@ function ProjectCard(props){
 }
 function Projects(){
   return h('section',{className:'sec',id:'projects'},div({className:'wrap'},
-    h(SectionHead,{n:'03',label:'Projects',title:['Things I’ve ',h('br',{key:1}),em2('actually built.')],sub:'One paid client project, a few web projects and some practice builds. More code is on my GitHub.'}),
+    h(SectionHead,{n:'03',label:'Projects',title:['Things I’ve ',h('br',{key:1}),em2('actually built.')],sub:'A mix of paid client work, collaborative contributions and independent engineering projects. I distinguish deployed features from ongoing research and learning.'}),
     div({className:'work'},PROJECTS.map(function(p,i){return h(ProjectCard,{key:p.id,p:p,i:i})}))));
 }
 
@@ -710,7 +719,7 @@ function Experience(){
         span({className:'mono muted'},'Experience'),
         div({className:'tl-role'},'Freelance web developer'),
         div({className:'tl-meta'},'FW82 Security Solutions · paid client work · from 24 Nov 2025'),
-        ul({className:'ticks'},['Frontend development with React.js','Responsive website development','UI design and styling','Backend-related implementation','Deployment','Working from client requirements'].map(function(t){return li({key:t},t)})),
+        ul({className:'ticks'},['Built and maintained a client-facing business website','React.js frontend development and responsive layouts','UI implementation and styling','Backend-related integration and deployment','Translated client requirements into working website features'].map(function(t){return li({key:t},t)})),
         div({className:'plinks',style:{marginTop:'18px'}},
           a({href:'https://www.fw82securitysolutions.com/',className:'pri',target:'_blank',rel:'noopener noreferrer'},'View the site',h(Icon,{name:'arrow',size:12,sw:2.2})))),
       h(Slab,{delay:.08},
