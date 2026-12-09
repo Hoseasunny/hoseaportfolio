@@ -1,63 +1,84 @@
-# 👨‍💻 Hosea Wambui — Web Developer Portfolio
+# Hosea Wamathai Wambui — Developer Portfolio
 
-Welcome to my portfolio! I am a passionate web developer and Data Science student interested in building modern, responsive, and user-friendly web experiences. I enjoy turning ideas into practical digital solutions through clean design and functional code.
+Portfolio: https://hoseaportfolio.vercel.app/
 
-## 🚀 About Me
+I am a BSc Data Science student at Meru University of Science and Technology (September 2024–expected 2028), based in Kenya. I build web applications and software systems, contribute to collaborative projects, and continue developing my skills in data science and cybersecurity.
 
-I am continuously developing my skills in frontend web development, UI/UX design, and programming. My goal is to create websites that combine attractive interfaces, accessibility, responsiveness, and a great user experience.
+## What I do
 
-- 🎓 **Education:** BSc Data Science
-- 💻 **Interests:** Frontend Development, Web Design, and Data Science
-- 🌱 **Currently Learning:** React, JavaScript, Python, and backend development
-- 🎯 **Goal:** Build useful digital products and collaborate on real-world projects.
+- Build responsive websites and user interfaces for real clients and projects.
+- Develop backend services, REST APIs, database-backed features and application workflows.
+- Work with Python and data tools to explore analysis, automation and intelligent systems.
+- Collaborate through Git, GitHub branches, pull requests, code reviews and regression testing.
+- Explore secure development, cybersecurity fundamentals and penetration-testing methodologies.
+- Plan software products, including SaaS concepts, architecture and cost-conscious deployment.
 
-## 🛠️ Technologies & Tools
+## Skills and technologies
 
-- **Frontend:** HTML5, CSS3, JavaScript, React
-- **Programming:** Python
-- **Data Science:** SQL, data analysis, statistics, and data visualization
-- **Tools:** Git, GitHub, VS Code, Vercel
-- **Design:** Responsive web design and UI/UX principles
+**Frontend:** HTML5, CSS3, JavaScript, React.js, Vite, responsive design, CSS Grid and Flexbox.
 
-## 🌐 Featured Projects
+**Backend and APIs:** Python, FastAPI, Node.js, Express.js, REST APIs, JSON, authentication concepts.
 
-### 1. Mashinani Rentos
-A web development project focused on a vehicle rental platform, with an emphasis on presenting rental options and providing customers with an accessible online experience.
+**Data and quantitative systems:** SQL, SQLite, Pandas, NumPy, scikit-learn, data analysis, data visualization, statistics foundations and quantitative research.
 
-🔗 [View Live Website](https://mashinani-rentos.vercel.app/)
+**Testing and developer tools:** pytest, Git, GitHub, GitHub Actions, npm, VS Code, Linux/Ubuntu on WSL and Vercel.
 
-### 2. Better the Best Construction
-A business website showcasing construction and renovation services, designed to establish an online presence and help potential customers discover the business.
+**Developing knowledge:** Web application security, penetration testing, network security, machine learning, advanced JavaScript and MT5 demo integration.
 
-🔗 [View Live Website](https://bt-teal.vercel.app/)
+Skill levels vary: some technologies have been used in working projects, while others are currently being learned or explored.
 
-### 3. Joshen
-A web development project demonstrating website design and implementation, with a focus on presenting content through an organized and accessible interface.
+## Selected projects and contributions
 
-🔗 [View Live Website](https://joshen.vercel.app/)
+### MAQTS — Multi-Agent Quantitative Trading System
+An ongoing local-first quantitative trading research and paper/demo platform. Work includes multi-agent architecture, market-data pipelines, strategy evaluation, risk controls, ledger-centred capital governance, regression testing and Exness MT5 demo integration. The project is not enabled for real-money trading.
 
-## 💡 What I Do
+Repository: https://github.com/Hoseasunny/MAQTS
 
-- Develop responsive websites for different screen sizes.
-- Build user interfaces using modern frontend technologies.
-- Customize and improve existing websites.
-- Work on website layouts, styling, and interactive functionality.
-- Use Git and GitHub for version control.
-- Continuously explore programming and data-driven solutions.
+### MamaCare
+Collaborative maternal-care platform. Contributions merged upstream include persistent in-app appointment notifications, authenticated notification APIs, a dashboard notification centre, facility analytics and medicine-access features.
 
-## 📈 My Development Journey
+Repository: https://github.com/Hoseasunny/mamacare
 
-I believe in learning by building. Every project gives me an opportunity to improve my technical skills, solve problems, and understand how to create better digital experiences.
+### FW82 Security Solutions
+Paid client website work beginning 24 November 2025. Work includes React frontend development, responsive layouts, UI implementation, backend-related integration and deployment.
 
-I am open to opportunities to collaborate, contribute to projects, and grow as a developer.
+Live website: https://www.fw82securitysolutions.com/
 
-## 📬 Contact & Connect
+### SUNTRAYA Technologies
+Early-stage company and SaaS product planning for a connected software ecosystem serving Kenyan and international customers. Work so far focuses on product direction, system thinking and a free-first hosting and deployment strategy. This is planning-stage work, not a launched SaaS product.
 
-- **GitHub:** [Explore My Repositories](https://github.com/hoseasunny)
-- **Portfolio:** Add your published portfolio URL here.
-- **LinkedIn:** Add your LinkedIn profile URL here.
-- **Email:** Add your professional email address here.
+Repository: https://github.com/Hoseasunny/suntraya-technologies
 
----
+### Other web projects
+- Mashinani Rentos — https://mashinani-rentos.vercel.app/
+- Better the Best Construction — https://bt-teal.vercel.app/
+- Joshen — https://joshen.vercel.app/
 
-⭐ Thank you for visiting my portfolio! Feel free to explore my projects and follow my journey as I continue learning and building.
+## Engineering practices and lessons
+
+- Critical application state needs clear ownership; for example, financial state in MAQTS is governed through a ledger service rather than being mutated by individual agents.
+- Risk controls should be deterministic and should not be overridden by agent recommendations.
+- Automated tests, regression checks and CI evidence help prevent changes from breaking existing functionality.
+- Product interfaces should be based on audience research and a deliberate design system, not generic templates.
+- Early products can start with low-cost or free infrastructure and scale as usage and business needs grow.
+- Features should be described honestly as shipped, in progress or exploratory.
+
+## Education
+
+**BSc Data Science** — Meru University of Science and Technology  
+September 2024 – expected 2028
+
+Relevant study areas include algorithms, databases, machine learning, statistics, data analysis, internet application programming and ICT project management.
+
+## Career direction
+
+I am particularly interested in software engineering, cybersecurity and penetration testing, data science, AI, backend systems and quantitative technology.
+
+I welcome internship and industrial attachment opportunities, junior developer opportunities, freelance web projects and collaborative open-source work.
+
+## Contact
+
+- Email: hoseasunny69@gmail.com
+- GitHub: https://github.com/Hoseasunny
+- LinkedIn: https://www.linkedin.com/in/hosea-wambui-b61680263
+- Portfolio: https://hoseaportfolio.vercel.app/
