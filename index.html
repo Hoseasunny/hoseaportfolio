@@ -190,10 +190,13 @@ em{font-style:normal;color:rgb(var(--fg)/.5)}
 .tier__bar i.on{background:var(--accent);box-shadow:0 0 10px rgb(var(--accent-rgb)/.6)}
 .note{margin-top:22px;color:rgb(var(--fg)/.5);font-size:14px;max-width:44rem}
 
-.work{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
-.work>*:nth-child(1){grid-column:span 7}.work>*:nth-child(2){grid-column:span 5}
-.work>*:nth-child(3){grid-column:span 5}.work>*:nth-child(4){grid-column:span 7}
-.work>*:nth-child(5),.work>*:nth-child(6){grid-column:span 6}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.work>*{grid-column:auto;min-width:0}
+.work .slab-wrap,.work .slab{height:100%;min-width:0}
+.work .pcard__info{flex:1;min-width:0}
+.work .pcard__top{align-items:flex-start;flex-wrap:wrap}
+.work .pcard__top h3{min-width:0;overflow-wrap:anywhere}
+.work .shot{width:100%;min-width:0}
 .shot{position:relative;border-radius:12px;overflow:hidden;flex:1;min-height:clamp(210px,21vw,300px);background:#0a0d14;box-shadow:inset 0 0 0 1px rgb(255 255 255/.08)}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .site{position:absolute;inset:0;display:flex;flex-direction:column;transition:transform .8s var(--ease-out)}
@@ -267,6 +270,7 @@ em{font-style:normal;color:rgb(var(--fg)/.5)}
 /* ---------- responsive ---------- */
 @media (max-width:1000px){
   .hero__grid{grid-template-columns:1fr}
+  .work{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stage{order:-1;height:clamp(260px,60vw,380px);--k:.72}
   .about{grid-template-columns:1fr;grid-template-rows:none}
   .about .lead{grid-row:auto}
@@ -279,7 +283,7 @@ em{font-style:normal;color:rgb(var(--fg)/.5)}
 @media (max-width:760px){
   .nav__links,.nav .btn{display:none}
   .burger{display:grid}
-  .work>*{grid-column:1/-1!important}
+  .work{grid-template-columns:1fr}
   .journey{grid-template-columns:1fr}
   .scroll-cue{display:none}
   .hero{align-items:flex-start;padding-top:96px}
@@ -353,22 +357,22 @@ var PROJECTS=[
    desc:'My own portfolio, showing my work and my development journey.',
    tags:['Frontend','Web technologies'],
    links:[{t:'Live site',h:'https://hoseaportfolio.vercel.app/',pri:1}]},
-  {id:'btb',title:'Better the Best Construction',badge:'Web project',color:'#f5a524',art:'build',url:'bt-teal.vercel.app',
-   desc:'A website project for a construction business.',
-   tags:['Web development'],
-   links:[{t:'Live site',h:'https://bt-teal.vercel.app',pri:1}]},
+  {id:'bbtc',title:'Better the Best Construction (BBTC)',badge:'Client website',color:'#b8c2cc',art:'build',url:'bt-teal.vercel.app',
+   desc:'A construction and renovation website introducing the business, presenting its services and guiding customer enquiries. Built around the message: “We renovate and advise on all construction areas.”',
+   tags:['Web development','Responsive design','SEO','Construction services'],
+   links:[{t:'Live site',h:'https://bt-teal.vercel.app/',pri:1}]},
   {id:'rentos',title:'Mashinani Rentos',badge:'Web project',color:'#7ee787',art:'cal',url:'mashinani-rentos.vercel.app',
    desc:'A web development project for a rentals business.',
    tags:['Web development'],
    links:[{t:'Live site',h:'https://mashinani-rentos.vercel.app',pri:1}]},
-  {id:'netflix',title:'Netflix Clone',badge:'Practice project',color:'#ff6b6b',art:'play',url:'github.com/Hoseasunny',
-   desc:'A frontend project inspired by Netflix, to practise recreating a UI, layout design and responsive development.',
-   tags:['HTML','CSS','JavaScript'],
-   links:[{t:'GitHub',h:GH,pri:1}]},
-  {id:'rain',title:'Raindrops Canvas',badge:'Practice project',color:'#8fb8ff',art:'drops',url:'github.com/Hoseasunny',
-   desc:'An interactive canvas animation in JavaScript, to explore animation concepts and visual programming.',
-   tags:['JavaScript','HTML Canvas'],
-   links:[{t:'GitHub',h:GH,pri:1}]}
+  {id:'essie',title:'Essie — Coffee, Cocktails & Creativity',badge:'Client website',color:'#d7a47c',art:'play',url:'hoseasunny.github.io/Essie-',
+   desc:'A hospitality portfolio for Esther Kihara, presenting her work as a barista and mixologist through editorial coffee and cocktail showcases, a visual gallery and clear contact paths.',
+   tags:['Web design','Responsive UI','JavaScript','SEO','Hospitality'],
+   links:[{t:'Live site',h:'https://hoseasunny.github.io/Essie-/',pri:1},{t:'GitHub',h:'https://github.com/Hoseasunny/Essie-'}]},
+  {id:'joshem',title:'JOSHEM General Cleaning Services',badge:'Business website',color:'#69c9c0',art:'shield',url:'joshen.vercel.app',
+   desc:'A business website for a general cleaning services company, presenting cleaning, fumigation, laundry and domestic staffing services with direct WhatsApp enquiry paths.',
+   tags:['React 18','Vite','Tailwind CSS','Framer Motion','GSAP','Swiper'],
+   links:[{t:'Live site',h:'https://joshen.vercel.app/',pri:1}]}
 ];
 
 var JOURNEY=[
